@@ -6,7 +6,7 @@ Have questions or want to get involved with the project? Reach out!
 
 **Chibuzor Awanye**  
 GitHub: [StrugglingAce](https://github.com/StrugglingAce)  
-Email: Chibuzor.Awanye"triosstudent.com
+Email: Chibuzor.Awanye@triosstudent.com
 
 ## 🤝 Contributing
 
